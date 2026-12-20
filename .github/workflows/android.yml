@@ -31,4 +31,3 @@ jobs:
         with:
           name: WESTRON-APK
           path: project/**/build/outputs/apk/debug/*.apk
-concurrency: 
