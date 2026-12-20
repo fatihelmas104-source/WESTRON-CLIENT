@@ -1,7 +1,7 @@
 
 name: WESTRON APK Build
 
-on:
+'on':
   workflow_dispatch:
 
 jobs:
